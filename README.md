@@ -3,14 +3,15 @@
 This repository consists of relevant materials and instructions necessary to complete a case study on analyzing the predictors of mortgage rate, housing listings, and unemployment rates on Housing Prices in Charlottesville using Time-Series data. This case study was created during the DS4002 course of Fall 2026.
 
 ## Hook Document
-Provided here is the [Hook Document](Hook%20document%20CS3.pdf) in order to gain an overview of the context behind this project. 
+Provided here is the [Hook Document](Hook%20document%20CS3.pdf) in order to gain an overview of the context behind this project. The overall significance and relation to the reader is outlined here. 
 
 
 ## Rubric
+Provided here is the [Rubric](Rubric%20CS3.pdf). This will provide you with a guidance of what to do for this project. This rubric outlines the necessary deliverables and values you should aim to achieve in order to answer the research question. 
 
 
 ## Data 
-The data is all from FRED (Federal Reserve Bank of St. Louis) 
+The data is all from FRED (Federal Reserve Bank of St. Louis). FRED provided us with our response variable of housing price index as well as the predictors of US Mortgage Rate, Unemployment Rate in Charlottesville, and the Active Listing Count in Charlottesville. These variable all span a different time frame and were measured in a different forms. However, this was addressed and balanced in our cleaned csv file. The data file contains a combined data csv as well as a cleaned csv. 
 
 [1] U.S. Federal Housing Finance Agency, "All-Transactions House Price Index for Charlottesville, VA (MSA)," FRED, series ATNHPIUS16820Q. [Online]. Available: https://fred.stlouisfed.org/series/ATNHPIUS16820Q. [Accessed: Oct. 19, 2026].
 
